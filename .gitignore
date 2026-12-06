@@ -1,0 +1,22 @@
+# Java build outputs
+java-proxy/build/
+*.class
+*.jar
+
+# Runtime PID and log files
+**/logs/
+**/run/
+*.pid
+*.log
+
+# Python cache
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# OS & editor files
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
